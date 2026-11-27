@@ -1,0 +1,8 @@
+venv/
+drowsy_env/
+dataset/
+models/
+.vscode/
+archive (1)/
+__pycache__/
+*.pyc
